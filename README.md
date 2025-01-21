@@ -6,7 +6,8 @@
        "code": ["HTML", "CSS", "JavaScript", "Java"],
        "framework": ["React", "SpringBoot"],
        "database": "MySQL",
-        challenge: "Actualmente estoy realizando certificaciones de AWS"
+       "cloud": ["AWS Academy Cloud Foundations ", "AWS Academy Cloud Developing"],
+        challenge: "Actualmente estoy comenzando curso de React Native"
       };
 
 
