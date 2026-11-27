@@ -1,27 +1,40 @@
-      ## ¡Hola Mundo! 👋
-      
-      const person = {
-        firstName: "Pame",
-        lastName: "Figueroa",
-       "code": ["HTML", "CSS", "JavaScript", "Java"],
-       "framework": ["React", "SpringBoot"],
-       "database": "MySQL",
-       "cloud": ["AWS Academy Cloud Foundations", "AWS Academy Cloud Developing"],
-        challenge: "Actualmente estoy comenzando curso de React Native"
-      };
+# ¡Hola! Soy Pame 👋
 
+### Ingeniera en Informática | Frontend Developer Junior
 
-<!--
-**PameFigueroaArias/PameFigueroaArias** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy Ingeniera en Informática y estoy enfocando mi desarrollo
+profesional en el área Frontend.
 
-Here are some ideas to get you started:
+Me interesa crear aplicaciones web, construir interfaces
+y seguir fortaleciendo mis habilidades mediante proyectos prácticos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Tecnologías y herramientas
+
+**Actualmente practicando:**
+- HTML
+- CSS
+- JavaScript
+- React
+
+**Conocimientos de formación:**
+- Java
+- Spring Boot
+- MySQL
+- APIs REST
+- Git y GitHub
+
+**Formación complementaria:**
+- AWS Academy Cloud Foundations
+- AWS Academy Cloud Developing
+
+### 🚀 Proyectos
+
+- [Inventario Básico Fullstack](https://github.com/PameFigueroaArias/inventario-basico-fullstack)
+- [Proyecto Carrito React](https://github.com/PameFigueroaArias/ProyectoCarritoReact)
+- [Frontend Carrito de Compras](https://github.com/PameFigueroaArias/front-carrodecompras)
+
+### 🎯 Mi objetivo
+
+Incorporarme a un equipo de desarrollo como Frontend Developer
+Junior o Trainee, aportar desde mis conocimientos y continuar
+creciendo profesionalmente.
