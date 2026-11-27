@@ -1,4 +1,4 @@
-# ¡Hola! Soy Pame 👋
+# ¡Hola! Soy Pam👋
 
 ### Ingeniera en Informática | Frontend Developer Junior
 
